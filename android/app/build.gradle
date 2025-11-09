@@ -57,7 +57,7 @@ react {
 /**
  * Set this to true to Run Proguard on Release builds to minify the Java bytecode.
  */
-def enableProguardInReleaseBuilds = false
+def enableProguardInReleaseBuilds = true
 
 /**
  * The preferred build flavor of JavaScriptCore (JSC)
@@ -86,6 +86,14 @@ android {
         versionName "1.0"
     }
     signingConfigs {
+        release {
+            if (project.hasProperty('MYAPP_UPLOAD_STORE_FILE')) {
+                storeFile file(MYAPP_UPLOAD_STORE_FILE)
+                storePassword MYAPP_UPLOAD_STORE_PASSWORD
+                keyAlias MYAPP_UPLOAD_KEY_ALIAS
+                keyPassword MYAPP_UPLOAD_KEY_PASSWORD
+            }
+        }
         debug {
             storeFile file('debug.keystore')
             storePassword 'android'
@@ -103,6 +111,7 @@ android {
             signingConfig signingConfigs.debug
             minifyEnabled enableProguardInReleaseBuilds
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
+            signingConfig signingConfigs.release
         }
     }
 }
@@ -117,3 +126,28 @@ dependencies {
         implementation jscFlavor
     }
 }
+
+
+
+project.ext.vectoricons = [
+   iconFontNames: [ 
+       'AntDesign.ttf',
+       'Entypo.ttf', 
+       'EvilIcons.ttf', 
+       'Feather.ttf',
+       'FontAwesome.ttf', 
+       'FontAwesome5_Brands.ttf',
+       'FontAwesome5_Regular.ttf',
+       'FontAwesome5_Solid.ttf',
+       'Fontisto.ttf',
+       'Foundation.ttf',
+       'Ionicons.ttf',
+       'MaterialCommunityIcons.ttf', 
+       'MaterialIcons.ttf', 
+       'Octicons.ttf', 
+       'SimpleLineIcons.ttf', 
+       'Zocial.ttf',      
+   ] // Name of the font files you want to copy
+]
+
+apply from: "../../node_modules/react-native-vector-icons/fonts.gradle"

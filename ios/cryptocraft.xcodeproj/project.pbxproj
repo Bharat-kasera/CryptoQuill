@@ -9,11 +9,67 @@
 /* Begin PBXBuildFile section */
 		00E356F31AD99517003FC87E /* cryptocraftTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* cryptocraftTests.m */; };
 		0C80B921A6F3F58F76C31292 /* libPods-cryptocraft.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-cryptocraft.a */; };
+		0C925627B2884DA495DDCCF6 /* Raleway-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9309757C6E7A466EB402E5A4 /* Raleway-Light.ttf */; };
+		1074FE3A268B4C739E5B88CD /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CFC246095C0B4B209146B30E /* Poppins-SemiBold.ttf */; };
+		133386B724FA4A59B5596C24 /* Poppins-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 24FF95EC9D374DFC9256189F /* Poppins-BlackItalic.ttf */; };
 		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		240FFFBE644445AC9D77C2ED /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E1BC7FE09B9940F9881B3F59 /* Poppins-Medium.ttf */; };
+		2811B51BAF3E44F494F53DE5 /* Poppins-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A507DFBDF3AD4416A8D39339 /* Poppins-Light.ttf */; };
+		31BC8B49C0B44F30AEC61022 /* Raleway-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C27D58FCAEEF4CD6946177DA /* Raleway-Italic.ttf */; };
+		3A892B770DF245758D38385B /* Raleway-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 13E4D1F4757241A68B33970F /* Raleway-SemiBold.ttf */; };
+		50EC952CA4CB46D5B3FEB3A7 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1F266DE09EB6472B827837D3 /* Poppins-Regular.ttf */; };
+		5E3CDA7A84AE4EDB9E08C857 /* Raleway-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 19CBD8C5039F4C14BFFEE053 /* Raleway-ExtraLight.ttf */; };
+		70DC9B224B0F47A08A252DF9 /* Raleway-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 20811B1F1D0B43BA8EB9D7B9 /* Raleway-SemiBoldItalic.ttf */; };
+		730C2C9290E64AD49F4E9ABA /* Raleway-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BD31AFA638404B5499AC50CC /* Raleway-ExtraBold.ttf */; };
 		7699B88040F8A987B510C191 /* libPods-cryptocraft-cryptocraftTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-cryptocraft-cryptocraftTests.a */; };
+		799E7E83EF214FA8915FC84A /* Poppins-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C5E45A7AF5394C70B7905FC4 /* Poppins-ExtraBold.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		82E67C6950D44B94A3349D57 /* Raleway-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F78A7B47CBF6426292A558DE /* Raleway-Black.ttf */; };
+		83997ACFD1FE4B3B866CD156 /* Poppins-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3872709046044975BEA9E133 /* Poppins-ThinItalic.ttf */; };
+		8A6E0898E3634E62AC531B92 /* Raleway-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0A7CD10D44D64DA280B2DD0F /* Raleway-Thin.ttf */; };
+		95B5CD93E647480088310839 /* Raleway-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9BEAB05F0439411C8F7B2557 /* Raleway-MediumItalic.ttf */; };
+		968B04167709431EA2F8EF9D /* Raleway-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 779BEC086FEF466492AA50C2 /* Raleway-Regular.ttf */; };
+		9983639EB9F44A6490451E06 /* Raleway-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1677806DB0D0448BB50E9B39 /* Raleway-ExtraBoldItalic.ttf */; };
+		A2C9018A2D2C0ED200911379 /* FontAwesome5_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C9017B2D2C0ED200911379 /* FontAwesome5_Brands.ttf */; };
+		A2C9018B2D2C0ED200911379 /* Ionicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901832D2C0ED200911379 /* Ionicons.ttf */; };
+		A2C9018C2D2C0ED200911379 /* SimpleLineIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901872D2C0ED200911379 /* SimpleLineIcons.ttf */; };
+		A2C9018D2D2C0ED200911379 /* FontAwesome.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C9017A2D2C0ED200911379 /* FontAwesome.ttf */; };
+		A2C9018E2D2C0ED200911379 /* Octicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901862D2C0ED200911379 /* Octicons.ttf */; };
+		A2C9018F2D2C0ED200911379 /* AntDesign.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901762D2C0ED200911379 /* AntDesign.ttf */; };
+		A2C901902D2C0ED200911379 /* MaterialCommunityIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901842D2C0ED200911379 /* MaterialCommunityIcons.ttf */; };
+		A2C901912D2C0ED200911379 /* EvilIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901782D2C0ED200911379 /* EvilIcons.ttf */; };
+		A2C901922D2C0ED200911379 /* Fontisto.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901812D2C0ED200911379 /* Fontisto.ttf */; };
+		A2C901932D2C0ED200911379 /* Entypo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901772D2C0ED200911379 /* Entypo.ttf */; };
+		A2C901942D2C0ED200911379 /* Foundation.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901822D2C0ED200911379 /* Foundation.ttf */; };
+		A2C901952D2C0ED200911379 /* FontAwesome5_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C9017C2D2C0ED200911379 /* FontAwesome5_Regular.ttf */; };
+		A2C901962D2C0ED200911379 /* Zocial.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901882D2C0ED200911379 /* Zocial.ttf */; };
+		A2C901972D2C0ED200911379 /* FontAwesome6_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C9017E2D2C0ED200911379 /* FontAwesome6_Brands.ttf */; };
+		A2C901982D2C0ED200911379 /* FontAwesome6_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901802D2C0ED200911379 /* FontAwesome6_Solid.ttf */; };
+		A2C901992D2C0ED200911379 /* MaterialIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901852D2C0ED200911379 /* MaterialIcons.ttf */; };
+		A2C9019A2D2C0ED200911379 /* Feather.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C901792D2C0ED200911379 /* Feather.ttf */; };
+		A2C9019B2D2C0ED200911379 /* FontAwesome6_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C9017F2D2C0ED200911379 /* FontAwesome6_Regular.ttf */; };
+		A2C9019C2D2C0ED200911379 /* FontAwesome5_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A2C9017D2D2C0ED200911379 /* FontAwesome5_Solid.ttf */; };
+		A67ED64E672B4B91B2743F1D /* Raleway-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BE24BADA436D4DEE8E6771BA /* Raleway-Medium.ttf */; };
+		AA0CC7A7963E4BF096C3158D /* Raleway-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 14D9F42119B3489B857FFAA1 /* Raleway-LightItalic.ttf */; };
+		BBDC0AE1378647649D5B32C8 /* Poppins-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6BC3D3CB3A3F49C0AA40CD0D /* Poppins-ExtraBoldItalic.ttf */; };
+		C07AD31E2974466B877EE719 /* Poppins-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2E08189FB0DC45EF803D85B6 /* Poppins-MediumItalic.ttf */; };
+		CA767C35643A40D5B7490773 /* Raleway-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5AD3393D0DA24645A2E0D60A /* Raleway-BoldItalic.ttf */; };
+		CEBDD23F090140E5BEB3666A /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4765CE2861F14C81A899844C /* Poppins-Bold.ttf */; };
+		D06C94DF4956416E80A42D45 /* Poppins-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8B54C2B0DC144E73B53D599B /* Poppins-LightItalic.ttf */; };
+		D59D2F7CD464D35B3CE01389 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		D8D66758BE294732834CE8B3 /* Poppins-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D79BDCC3AAB741F595F50E36 /* Poppins-Black.ttf */; };
+		DC1F28A93166435F903AAD2C /* Raleway-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 95E80B0B7FCC487097D839AB /* Raleway-BlackItalic.ttf */; };
+		DC2AB46570054C7F9ACF03F0 /* Poppins-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 876EE5D6EC664BB09A230B7E /* Poppins-BoldItalic.ttf */; };
+		DD8F9152710742FD92376C41 /* Poppins-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = EA4B0457A7CC48E5B6F5C2BC /* Poppins-Thin.ttf */; };
+		DE9F930C620E409087F72288 /* Poppins-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D06E2413C9544B7BC67AB4B /* Poppins-ExtraLightItalic.ttf */; };
+		E0B94600A5E440C0B2C65951 /* Raleway-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3BD0EB48264C4320AFD21901 /* Raleway-Bold.ttf */; };
+		E42197068DE94E22961D714B /* Raleway-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0C5706BC550A4603B78E1E5B /* Raleway-ThinItalic.ttf */; };
+		E6AF24F6388A4045A984A0C3 /* Poppins-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3BD6C0E86041415097A16FCE /* Poppins-SemiBoldItalic.ttf */; };
+		F4192C06938148BEB9F3DC4A /* Raleway-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 36ED8B5E15634E2EA7C64CD3 /* Raleway-ExtraLightItalic.ttf */; };
+		F493966E30BC4567A6756873 /* Poppins-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E0599A3FEE194D72A60B1429 /* Poppins-Italic.ttf */; };
+		FF5E20D0817D43198D6CE4AB /* Poppins-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0AF357FD15E54F0EB89E4D8B /* Poppins-ExtraLight.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -30,6 +86,9 @@
 		00E356EE1AD99517003FC87E /* cryptocraftTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cryptocraftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00E356F21AD99517003FC87E /* cryptocraftTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = cryptocraftTests.m; sourceTree = "<group>"; };
+		0A7CD10D44D64DA280B2DD0F /* Raleway-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Thin.ttf"; path = "../app/assets/fonts/Raleway-Thin.ttf"; sourceTree = "<group>"; };
+		0AF357FD15E54F0EB89E4D8B /* Poppins-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraLight.ttf"; path = "../app/assets/fonts/Poppins-ExtraLight.ttf"; sourceTree = "<group>"; };
+		0C5706BC550A4603B78E1E5B /* Raleway-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-ThinItalic.ttf"; path = "../app/assets/fonts/Raleway-ThinItalic.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* cryptocraft.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cryptocraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = cryptocraft/AppDelegate.h; sourceTree = "<group>"; };
 		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = cryptocraft/AppDelegate.mm; sourceTree = "<group>"; };
@@ -37,14 +96,66 @@
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = cryptocraft/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = cryptocraft/main.m; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = cryptocraft/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		13E4D1F4757241A68B33970F /* Raleway-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-SemiBold.ttf"; path = "../app/assets/fonts/Raleway-SemiBold.ttf"; sourceTree = "<group>"; };
+		14D9F42119B3489B857FFAA1 /* Raleway-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-LightItalic.ttf"; path = "../app/assets/fonts/Raleway-LightItalic.ttf"; sourceTree = "<group>"; };
+		1677806DB0D0448BB50E9B39 /* Raleway-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-ExtraBoldItalic.ttf"; path = "../app/assets/fonts/Raleway-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		19CBD8C5039F4C14BFFEE053 /* Raleway-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-ExtraLight.ttf"; path = "../app/assets/fonts/Raleway-ExtraLight.ttf"; sourceTree = "<group>"; };
 		19F6CBCC0A4E27FBF8BF4A61 /* libPods-cryptocraft-cryptocraftTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-cryptocraft-cryptocraftTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F266DE09EB6472B827837D3 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Regular.ttf"; path = "../app/assets/fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; };
+		20811B1F1D0B43BA8EB9D7B9 /* Raleway-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-SemiBoldItalic.ttf"; path = "../app/assets/fonts/Raleway-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		24FF95EC9D374DFC9256189F /* Poppins-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-BlackItalic.ttf"; path = "../app/assets/fonts/Poppins-BlackItalic.ttf"; sourceTree = "<group>"; };
+		2D06E2413C9544B7BC67AB4B /* Poppins-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraLightItalic.ttf"; path = "../app/assets/fonts/Poppins-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		2E08189FB0DC45EF803D85B6 /* Poppins-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-MediumItalic.ttf"; path = "../app/assets/fonts/Poppins-MediumItalic.ttf"; sourceTree = "<group>"; };
+		36ED8B5E15634E2EA7C64CD3 /* Raleway-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-ExtraLightItalic.ttf"; path = "../app/assets/fonts/Raleway-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		3872709046044975BEA9E133 /* Poppins-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ThinItalic.ttf"; path = "../app/assets/fonts/Poppins-ThinItalic.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-cryptocraft.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cryptocraft.debug.xcconfig"; path = "Target Support Files/Pods-cryptocraft/Pods-cryptocraft.debug.xcconfig"; sourceTree = "<group>"; };
+		3BD0EB48264C4320AFD21901 /* Raleway-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Bold.ttf"; path = "../app/assets/fonts/Raleway-Bold.ttf"; sourceTree = "<group>"; };
+		3BD6C0E86041415097A16FCE /* Poppins-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-SemiBoldItalic.ttf"; path = "../app/assets/fonts/Poppins-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		4765CE2861F14C81A899844C /* Poppins-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Bold.ttf"; path = "../app/assets/fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-cryptocraft.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cryptocraft.release.xcconfig"; path = "Target Support Files/Pods-cryptocraft/Pods-cryptocraft.release.xcconfig"; sourceTree = "<group>"; };
+		5AD3393D0DA24645A2E0D60A /* Raleway-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-BoldItalic.ttf"; path = "../app/assets/fonts/Raleway-BoldItalic.ttf"; sourceTree = "<group>"; };
 		5B7EB9410499542E8C5724F5 /* Pods-cryptocraft-cryptocraftTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cryptocraft-cryptocraftTests.debug.xcconfig"; path = "Target Support Files/Pods-cryptocraft-cryptocraftTests/Pods-cryptocraft-cryptocraftTests.debug.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-cryptocraft.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-cryptocraft.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BC3D3CB3A3F49C0AA40CD0D /* Poppins-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraBoldItalic.ttf"; path = "../app/assets/fonts/Poppins-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		779BEC086FEF466492AA50C2 /* Raleway-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Regular.ttf"; path = "../app/assets/fonts/Raleway-Regular.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = cryptocraft/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		876EE5D6EC664BB09A230B7E /* Poppins-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-BoldItalic.ttf"; path = "../app/assets/fonts/Poppins-BoldItalic.ttf"; sourceTree = "<group>"; };
 		89C6BE57DB24E9ADA2F236DE /* Pods-cryptocraft-cryptocraftTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-cryptocraft-cryptocraftTests.release.xcconfig"; path = "Target Support Files/Pods-cryptocraft-cryptocraftTests/Pods-cryptocraft-cryptocraftTests.release.xcconfig"; sourceTree = "<group>"; };
+		8B54C2B0DC144E73B53D599B /* Poppins-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-LightItalic.ttf"; path = "../app/assets/fonts/Poppins-LightItalic.ttf"; sourceTree = "<group>"; };
+		9309757C6E7A466EB402E5A4 /* Raleway-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Light.ttf"; path = "../app/assets/fonts/Raleway-Light.ttf"; sourceTree = "<group>"; };
+		95E80B0B7FCC487097D839AB /* Raleway-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-BlackItalic.ttf"; path = "../app/assets/fonts/Raleway-BlackItalic.ttf"; sourceTree = "<group>"; };
+		9BEAB05F0439411C8F7B2557 /* Raleway-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-MediumItalic.ttf"; path = "../app/assets/fonts/Raleway-MediumItalic.ttf"; sourceTree = "<group>"; };
+		A2C901762D2C0ED200911379 /* AntDesign.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = AntDesign.ttf; sourceTree = "<group>"; };
+		A2C901772D2C0ED200911379 /* Entypo.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Entypo.ttf; sourceTree = "<group>"; };
+		A2C901782D2C0ED200911379 /* EvilIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = EvilIcons.ttf; sourceTree = "<group>"; };
+		A2C901792D2C0ED200911379 /* Feather.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Feather.ttf; sourceTree = "<group>"; };
+		A2C9017A2D2C0ED200911379 /* FontAwesome.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome.ttf; sourceTree = "<group>"; };
+		A2C9017B2D2C0ED200911379 /* FontAwesome5_Brands.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome5_Brands.ttf; sourceTree = "<group>"; };
+		A2C9017C2D2C0ED200911379 /* FontAwesome5_Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome5_Regular.ttf; sourceTree = "<group>"; };
+		A2C9017D2D2C0ED200911379 /* FontAwesome5_Solid.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome5_Solid.ttf; sourceTree = "<group>"; };
+		A2C9017E2D2C0ED200911379 /* FontAwesome6_Brands.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome6_Brands.ttf; sourceTree = "<group>"; };
+		A2C9017F2D2C0ED200911379 /* FontAwesome6_Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome6_Regular.ttf; sourceTree = "<group>"; };
+		A2C901802D2C0ED200911379 /* FontAwesome6_Solid.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = FontAwesome6_Solid.ttf; sourceTree = "<group>"; };
+		A2C901812D2C0ED200911379 /* Fontisto.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Fontisto.ttf; sourceTree = "<group>"; };
+		A2C901822D2C0ED200911379 /* Foundation.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Foundation.ttf; sourceTree = "<group>"; };
+		A2C901832D2C0ED200911379 /* Ionicons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Ionicons.ttf; sourceTree = "<group>"; };
+		A2C901842D2C0ED200911379 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = MaterialCommunityIcons.ttf; sourceTree = "<group>"; };
+		A2C901852D2C0ED200911379 /* MaterialIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = MaterialIcons.ttf; sourceTree = "<group>"; };
+		A2C901862D2C0ED200911379 /* Octicons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Octicons.ttf; sourceTree = "<group>"; };
+		A2C901872D2C0ED200911379 /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = SimpleLineIcons.ttf; sourceTree = "<group>"; };
+		A2C901882D2C0ED200911379 /* Zocial.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Zocial.ttf; sourceTree = "<group>"; };
+		A507DFBDF3AD4416A8D39339 /* Poppins-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Light.ttf"; path = "../app/assets/fonts/Poppins-Light.ttf"; sourceTree = "<group>"; };
+		BD31AFA638404B5499AC50CC /* Raleway-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-ExtraBold.ttf"; path = "../app/assets/fonts/Raleway-ExtraBold.ttf"; sourceTree = "<group>"; };
+		BE24BADA436D4DEE8E6771BA /* Raleway-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Medium.ttf"; path = "../app/assets/fonts/Raleway-Medium.ttf"; sourceTree = "<group>"; };
+		C27D58FCAEEF4CD6946177DA /* Raleway-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Italic.ttf"; path = "../app/assets/fonts/Raleway-Italic.ttf"; sourceTree = "<group>"; };
+		C5E45A7AF5394C70B7905FC4 /* Poppins-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-ExtraBold.ttf"; path = "../app/assets/fonts/Poppins-ExtraBold.ttf"; sourceTree = "<group>"; };
+		CFC246095C0B4B209146B30E /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-SemiBold.ttf"; path = "../app/assets/fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+		D79BDCC3AAB741F595F50E36 /* Poppins-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Black.ttf"; path = "../app/assets/fonts/Poppins-Black.ttf"; sourceTree = "<group>"; };
+		E0599A3FEE194D72A60B1429 /* Poppins-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Italic.ttf"; path = "../app/assets/fonts/Poppins-Italic.ttf"; sourceTree = "<group>"; };
+		E1BC7FE09B9940F9881B3F59 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Medium.ttf"; path = "../app/assets/fonts/Poppins-Medium.ttf"; sourceTree = "<group>"; };
+		EA4B0457A7CC48E5B6F5C2BC /* Poppins-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Poppins-Thin.ttf"; path = "../app/assets/fonts/Poppins-Thin.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F78A7B47CBF6426292A558DE /* Raleway-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Raleway-Black.ttf"; path = "../app/assets/fonts/Raleway-Black.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -108,6 +219,49 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		7E897A7DAFD64AE0B63B8E60 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D79BDCC3AAB741F595F50E36 /* Poppins-Black.ttf */,
+				24FF95EC9D374DFC9256189F /* Poppins-BlackItalic.ttf */,
+				4765CE2861F14C81A899844C /* Poppins-Bold.ttf */,
+				876EE5D6EC664BB09A230B7E /* Poppins-BoldItalic.ttf */,
+				C5E45A7AF5394C70B7905FC4 /* Poppins-ExtraBold.ttf */,
+				6BC3D3CB3A3F49C0AA40CD0D /* Poppins-ExtraBoldItalic.ttf */,
+				0AF357FD15E54F0EB89E4D8B /* Poppins-ExtraLight.ttf */,
+				2D06E2413C9544B7BC67AB4B /* Poppins-ExtraLightItalic.ttf */,
+				E0599A3FEE194D72A60B1429 /* Poppins-Italic.ttf */,
+				A507DFBDF3AD4416A8D39339 /* Poppins-Light.ttf */,
+				8B54C2B0DC144E73B53D599B /* Poppins-LightItalic.ttf */,
+				E1BC7FE09B9940F9881B3F59 /* Poppins-Medium.ttf */,
+				2E08189FB0DC45EF803D85B6 /* Poppins-MediumItalic.ttf */,
+				1F266DE09EB6472B827837D3 /* Poppins-Regular.ttf */,
+				CFC246095C0B4B209146B30E /* Poppins-SemiBold.ttf */,
+				3BD6C0E86041415097A16FCE /* Poppins-SemiBoldItalic.ttf */,
+				EA4B0457A7CC48E5B6F5C2BC /* Poppins-Thin.ttf */,
+				3872709046044975BEA9E133 /* Poppins-ThinItalic.ttf */,
+				F78A7B47CBF6426292A558DE /* Raleway-Black.ttf */,
+				95E80B0B7FCC487097D839AB /* Raleway-BlackItalic.ttf */,
+				3BD0EB48264C4320AFD21901 /* Raleway-Bold.ttf */,
+				5AD3393D0DA24645A2E0D60A /* Raleway-BoldItalic.ttf */,
+				BD31AFA638404B5499AC50CC /* Raleway-ExtraBold.ttf */,
+				1677806DB0D0448BB50E9B39 /* Raleway-ExtraBoldItalic.ttf */,
+				19CBD8C5039F4C14BFFEE053 /* Raleway-ExtraLight.ttf */,
+				36ED8B5E15634E2EA7C64CD3 /* Raleway-ExtraLightItalic.ttf */,
+				C27D58FCAEEF4CD6946177DA /* Raleway-Italic.ttf */,
+				9309757C6E7A466EB402E5A4 /* Raleway-Light.ttf */,
+				14D9F42119B3489B857FFAA1 /* Raleway-LightItalic.ttf */,
+				BE24BADA436D4DEE8E6771BA /* Raleway-Medium.ttf */,
+				9BEAB05F0439411C8F7B2557 /* Raleway-MediumItalic.ttf */,
+				779BEC086FEF466492AA50C2 /* Raleway-Regular.ttf */,
+				13E4D1F4757241A68B33970F /* Raleway-SemiBold.ttf */,
+				20811B1F1D0B43BA8EB9D7B9 /* Raleway-SemiBoldItalic.ttf */,
+				0A7CD10D44D64DA280B2DD0F /* Raleway-Thin.ttf */,
+				0C5706BC550A4603B78E1E5B /* Raleway-ThinItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
@@ -118,12 +272,14 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				A2C901892D2C0ED200911379 /* Fonts */,
 				13B07FAE1A68108700A75B9A /* cryptocraft */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				00E356EF1AD99517003FC87E /* cryptocraftTests */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				7E897A7DAFD64AE0B63B8E60 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -137,6 +293,32 @@
 				00E356EE1AD99517003FC87E /* cryptocraftTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A2C901892D2C0ED200911379 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				A2C901762D2C0ED200911379 /* AntDesign.ttf */,
+				A2C901772D2C0ED200911379 /* Entypo.ttf */,
+				A2C901782D2C0ED200911379 /* EvilIcons.ttf */,
+				A2C901792D2C0ED200911379 /* Feather.ttf */,
+				A2C9017A2D2C0ED200911379 /* FontAwesome.ttf */,
+				A2C9017B2D2C0ED200911379 /* FontAwesome5_Brands.ttf */,
+				A2C9017C2D2C0ED200911379 /* FontAwesome5_Regular.ttf */,
+				A2C9017D2D2C0ED200911379 /* FontAwesome5_Solid.ttf */,
+				A2C9017E2D2C0ED200911379 /* FontAwesome6_Brands.ttf */,
+				A2C9017F2D2C0ED200911379 /* FontAwesome6_Regular.ttf */,
+				A2C901802D2C0ED200911379 /* FontAwesome6_Solid.ttf */,
+				A2C901812D2C0ED200911379 /* Fontisto.ttf */,
+				A2C901822D2C0ED200911379 /* Foundation.ttf */,
+				A2C901832D2C0ED200911379 /* Ionicons.ttf */,
+				A2C901842D2C0ED200911379 /* MaterialCommunityIcons.ttf */,
+				A2C901852D2C0ED200911379 /* MaterialIcons.ttf */,
+				A2C901862D2C0ED200911379 /* Octicons.ttf */,
+				A2C901872D2C0ED200911379 /* SimpleLineIcons.ttf */,
+				A2C901882D2C0ED200911379 /* Zocial.ttf */,
+			);
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
@@ -245,6 +427,62 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				D8D66758BE294732834CE8B3 /* Poppins-Black.ttf in Resources */,
+				133386B724FA4A59B5596C24 /* Poppins-BlackItalic.ttf in Resources */,
+				CEBDD23F090140E5BEB3666A /* Poppins-Bold.ttf in Resources */,
+				DC2AB46570054C7F9ACF03F0 /* Poppins-BoldItalic.ttf in Resources */,
+				799E7E83EF214FA8915FC84A /* Poppins-ExtraBold.ttf in Resources */,
+				BBDC0AE1378647649D5B32C8 /* Poppins-ExtraBoldItalic.ttf in Resources */,
+				FF5E20D0817D43198D6CE4AB /* Poppins-ExtraLight.ttf in Resources */,
+				DE9F930C620E409087F72288 /* Poppins-ExtraLightItalic.ttf in Resources */,
+				F493966E30BC4567A6756873 /* Poppins-Italic.ttf in Resources */,
+				2811B51BAF3E44F494F53DE5 /* Poppins-Light.ttf in Resources */,
+				D06C94DF4956416E80A42D45 /* Poppins-LightItalic.ttf in Resources */,
+				240FFFBE644445AC9D77C2ED /* Poppins-Medium.ttf in Resources */,
+				C07AD31E2974466B877EE719 /* Poppins-MediumItalic.ttf in Resources */,
+				50EC952CA4CB46D5B3FEB3A7 /* Poppins-Regular.ttf in Resources */,
+				1074FE3A268B4C739E5B88CD /* Poppins-SemiBold.ttf in Resources */,
+				E6AF24F6388A4045A984A0C3 /* Poppins-SemiBoldItalic.ttf in Resources */,
+				DD8F9152710742FD92376C41 /* Poppins-Thin.ttf in Resources */,
+				83997ACFD1FE4B3B866CD156 /* Poppins-ThinItalic.ttf in Resources */,
+				82E67C6950D44B94A3349D57 /* Raleway-Black.ttf in Resources */,
+				DC1F28A93166435F903AAD2C /* Raleway-BlackItalic.ttf in Resources */,
+				E0B94600A5E440C0B2C65951 /* Raleway-Bold.ttf in Resources */,
+				CA767C35643A40D5B7490773 /* Raleway-BoldItalic.ttf in Resources */,
+				730C2C9290E64AD49F4E9ABA /* Raleway-ExtraBold.ttf in Resources */,
+				9983639EB9F44A6490451E06 /* Raleway-ExtraBoldItalic.ttf in Resources */,
+				5E3CDA7A84AE4EDB9E08C857 /* Raleway-ExtraLight.ttf in Resources */,
+				F4192C06938148BEB9F3DC4A /* Raleway-ExtraLightItalic.ttf in Resources */,
+				31BC8B49C0B44F30AEC61022 /* Raleway-Italic.ttf in Resources */,
+				0C925627B2884DA495DDCCF6 /* Raleway-Light.ttf in Resources */,
+				AA0CC7A7963E4BF096C3158D /* Raleway-LightItalic.ttf in Resources */,
+				A67ED64E672B4B91B2743F1D /* Raleway-Medium.ttf in Resources */,
+				95B5CD93E647480088310839 /* Raleway-MediumItalic.ttf in Resources */,
+				968B04167709431EA2F8EF9D /* Raleway-Regular.ttf in Resources */,
+				A2C9018A2D2C0ED200911379 /* FontAwesome5_Brands.ttf in Resources */,
+				A2C9018B2D2C0ED200911379 /* Ionicons.ttf in Resources */,
+				A2C9018C2D2C0ED200911379 /* SimpleLineIcons.ttf in Resources */,
+				A2C9018D2D2C0ED200911379 /* FontAwesome.ttf in Resources */,
+				A2C9018E2D2C0ED200911379 /* Octicons.ttf in Resources */,
+				A2C9018F2D2C0ED200911379 /* AntDesign.ttf in Resources */,
+				A2C901902D2C0ED200911379 /* MaterialCommunityIcons.ttf in Resources */,
+				A2C901912D2C0ED200911379 /* EvilIcons.ttf in Resources */,
+				A2C901922D2C0ED200911379 /* Fontisto.ttf in Resources */,
+				A2C901932D2C0ED200911379 /* Entypo.ttf in Resources */,
+				A2C901942D2C0ED200911379 /* Foundation.ttf in Resources */,
+				A2C901952D2C0ED200911379 /* FontAwesome5_Regular.ttf in Resources */,
+				A2C901962D2C0ED200911379 /* Zocial.ttf in Resources */,
+				A2C901972D2C0ED200911379 /* FontAwesome6_Brands.ttf in Resources */,
+				A2C901982D2C0ED200911379 /* FontAwesome6_Solid.ttf in Resources */,
+				A2C901992D2C0ED200911379 /* MaterialIcons.ttf in Resources */,
+				A2C9019A2D2C0ED200911379 /* Feather.ttf in Resources */,
+				A2C9019B2D2C0ED200911379 /* FontAwesome6_Regular.ttf in Resources */,
+				A2C9019C2D2C0ED200911379 /* FontAwesome5_Solid.ttf in Resources */,
+				3A892B770DF245758D38385B /* Raleway-SemiBold.ttf in Resources */,
+				70DC9B224B0F47A08A252DF9 /* Raleway-SemiBoldItalic.ttf in Resources */,
+				8A6E0898E3634E62AC531B92 /* Raleway-Thin.ttf in Resources */,
+				E42197068DE94E22961D714B /* Raleway-ThinItalic.ttf in Resources */,
+				D59D2F7CD464D35B3CE01389 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -584,7 +822,14 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -649,7 +894,13 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
